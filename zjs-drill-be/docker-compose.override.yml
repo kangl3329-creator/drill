@@ -1,0 +1,14 @@
+# docker-compose.override.yml
+version: '3.8'
+services:
+  backend:
+    command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]
+    environment:
+      # 在开发时，强制加载 .env.dev
+      - ENV_FILE=.env.dev
+    volumes:
+      # 挂载代码实现热重载
+      - ./app:/app/app
+    ports:
+      # 直接暴露端口方便API调试
+      - "8000:8000"

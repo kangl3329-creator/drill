@@ -1,0 +1,21 @@
+# requirements.txt
+fastapi>=0.68.0
+python-multipart
+uvicorn>=0.15.0
+gunicorn>=20.0.0
+websockets>=10.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+mysql-connector-python
+sqlmodel~=0.0.24
+pika~=1.3.2
+loguru~=0.7.0
+colorlog~=6.9.0
+python-dotenv~=1.1.1
+# --- 为安全登录功能添加 ---
+passlib[bcrypt]~=1.7.4
+python-jose[cryptography]~=3.5.0
+SQLAlchemy~=2.0.41
+pyfiglet~=1.0.3
+starlette~=0.46.2
+httpx~=0.28.1
